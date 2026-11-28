@@ -8947,7 +8947,7 @@
       "id": "reel-20261128-1700-653a61773e",
       "data": "2026-11-28",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 03 - O conselho do emprego seguro.mp4",
         "sha256": "653a61773e118130a6e8208c1e3efed3bf7945c0aaef4e34b5ef747bc27dded3"
@@ -8960,12 +8960,17 @@
       },
       "instagram": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18119039804331359",
+        "publicado_em": "2026-11-28T18:24:05.162904-03:00"
       },
       "facebook": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1719812183004747",
+        "publicado_em": "2026-11-28T18:24:18.119537-03:00"
+      },
+      "concluido_em": "2026-11-28T18:24:18.129897-03:00"
     },
     {
       "id": "reel-20261128-2000-c888567016",
