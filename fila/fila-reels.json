@@ -9097,7 +9097,7 @@
       "id": "reel-20261129-1700-cfea5c42ac",
       "data": "2026-11-29",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m30 - Pai Rico 04 - Trabalhando de graca.mp4",
         "sha256": "cfea5c42ac98310299f692674a071744cba82a5bbf4f6df5d51cdc4e5a19e399"
@@ -9110,12 +9110,17 @@
       },
       "instagram": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPela primeira vez, não era hora trocada por moeda.\n\nEssa é a lição: os ricos não trabalham pelo dinheiro.\n\nFazem o dinheiro trabalhar pra eles.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18121280969325553",
+        "publicado_em": "2026-11-29T17:23:19.524886-03:00"
       },
       "facebook": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nPela primeira vez, não era hora trocada por moeda.\n\nEssa é a lição: os ricos não trabalham pelo dinheiro.\n\nFazem o dinheiro trabalhar pra eles.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "28807667528911247",
+        "publicado_em": "2026-11-29T17:23:29.330224-03:00"
+      },
+      "concluido_em": "2026-11-29T17:23:29.377850-03:00"
     },
     {
       "id": "reel-20261129-2000-5472afd3d1",
