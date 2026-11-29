@@ -9046,7 +9046,8 @@
         "asset": "reel-8765466f50-Tamanho-3m00---Pai-Rico-03---O-conselho-do-emprego-seguro.mp4",
         "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/reel-8765466f50-Tamanho-3m00---Pai-Rico-03---O-conselho-do-emprego-seguro.mp4",
         "sha256": "8765466f508067f4aa9052e098590ccff56311636681521f340c20778cccd561",
-        "tamanho_bytes": 27166732
+        "tamanho_bytes": 27166732,
+        "removido_da_release_em": "2026-11-29T12:25:36.244672-03:00"
       },
       "instagram": {
         "legenda": "\"Estuda e arruma um emprego seguro.\" Você já ouviu isso, né?\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEntão, o conselho pra usar no lugar é esse.\n\nEstuda, sim.\n\nMas estuda como o dinheiro funciona.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
