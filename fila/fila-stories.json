@@ -3121,7 +3121,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-47605e5224-Babilonia-Deixe-de-Ser-Pobre-01---Nunca-vai-dar.mp4",
             "sha256": "47605e52247fb3fb91308e04222d0cb3e910d61024cccb7916f0946c71ebf9c2",
             "tamanho_bytes": 11605328,
-            "duracao_segundos": 48.708
+            "duracao_segundos": 48.708,
+            "removido_da_release_em": "2026-11-29T09:34:07.132270-03:00"
           },
           "instagram": {
             "status": "publicado",
