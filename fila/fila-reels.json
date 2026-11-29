@@ -9007,7 +9007,7 @@
       "id": "reel-20261129-0800-88865ee700",
       "data": "2026-11-29",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Mente Milionaria 03 - A raiz e o fruto.mp4",
         "sha256": "88865ee700660211bc5aa5837a4de9e76236919e5c9457fc1f3735b90681275a"
@@ -9020,12 +9020,17 @@
       },
       "instagram": {
         "legenda": "Trabalhar mais não vai te deixar rico.\n\nParece papo de preguiçoso, né?\n\nMas não é.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nE com a mão na cabeça: \"eu tenho uma mente milionária.\" Resumindo: quer mudar o fruto?\n\nMuda a raiz.\n\nSimples assim.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18079849166725940",
+        "publicado_em": "2026-11-29T09:32:00.396677-03:00"
       },
       "facebook": {
         "legenda": "Trabalhar mais não vai te deixar rico.\n\nParece papo de preguiçoso, né?\n\nMas não é.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nE com a mão na cabeça: \"eu tenho uma mente milionária.\" Resumindo: quer mudar o fruto?\n\nMuda a raiz.\n\nSimples assim.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1865963311097442",
+        "publicado_em": "2026-11-29T09:32:13.741868-03:00"
+      },
+      "concluido_em": "2026-11-29T09:32:13.751666-03:00"
     },
     {
       "id": "reel-20261129-1100-8765466f50",
