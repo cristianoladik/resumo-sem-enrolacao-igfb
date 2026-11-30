@@ -9187,7 +9187,7 @@
       "id": "reel-20261130-1100-5cdc29b166",
       "data": "2026-11-30",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Pai Rico 04 - Trabalhando de graca.mp4",
         "sha256": "5cdc29b16691dcff382f5e1bb63dee64b938e97349a036d04f45b044a16e2181"
@@ -9200,18 +9200,23 @@
       },
       "instagram": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEssa é a lição: os ricos não trabalham pelo dinheiro.\n\nEles fazem o dinheiro trabalhar pra eles.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18089257784322322",
+        "publicado_em": "2026-11-30T15:55:59.683657-03:00"
       },
       "facebook": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nEssa é a lição: os ricos não trabalham pelo dinheiro.\n\nEles fazem o dinheiro trabalhar pra eles.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1122460140555261",
+        "publicado_em": "2026-11-30T15:56:08.372853-03:00"
+      },
+      "concluido_em": "2026-11-30T15:56:08.381362-03:00"
     },
     {
       "id": "reel-20261130-1400-469e57df53",
       "data": "2026-11-30",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "469e57df532ec0764e19dbb0526376a4ee437097dce480c6613cc550ddfe4e6d"
@@ -9224,12 +9229,17 @@
       },
       "instagram": {
         "legenda": "Um escrivão trabalhou a noite toda, com dor nas costas e a vista ardendo.\n\nEm troca de um segredo.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nMas ele segurou.\n\nVocê é a primeira conta do mês.\n\nNão a última.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18091199684686680",
+        "publicado_em": "2026-11-30T15:57:08.060604-03:00"
       },
       "facebook": {
         "legenda": "Um escrivão trabalhou a noite toda, com dor nas costas e a vista ardendo.\n\nEm troca de um segredo.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nMas ele segurou.\n\nVocê é a primeira conta do mês.\n\nNão a última.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2231118637474616",
+        "publicado_em": "2026-11-30T15:57:22.096532-03:00"
+      },
+      "concluido_em": "2026-11-30T15:57:22.105080-03:00"
     },
     {
       "id": "reel-20261130-1700-c6d4e6b135",
