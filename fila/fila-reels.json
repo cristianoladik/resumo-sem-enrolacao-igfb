@@ -9127,7 +9127,7 @@
       "id": "reel-20261129-2000-5472afd3d1",
       "data": "2026-11-29",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "5472afd3d1f6efd63129a6168c7bd59a3901461c8383fd5a495bc653c8d18de1"
@@ -9140,12 +9140,17 @@
       },
       "instagram": {
         "legenda": "Você paga o aluguel, o mercado, o cartão.\n\nE paga todo mundo antes de pagar a pessoa mais importante.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNão ficou mais apertado do que antes.\n\nQuase nem sentiu diferença.\n\nFoi assim que começou o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18133570150700824",
+        "publicado_em": "2026-11-29T21:58:41.652131-03:00"
       },
       "facebook": {
         "legenda": "Você paga o aluguel, o mercado, o cartão.\n\nE paga todo mundo antes de pagar a pessoa mais importante.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNão ficou mais apertado do que antes.\n\nQuase nem sentiu diferença.\n\nFoi assim que começou o homem mais rico da Babilônia.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1643592480322834",
+        "publicado_em": "2026-11-29T21:58:53.887611-03:00"
+      },
+      "concluido_em": "2026-11-29T21:58:53.900345-03:00"
     },
     {
       "id": "reel-20261130-0800-170d8517d2",
