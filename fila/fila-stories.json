@@ -3154,7 +3154,7 @@
       "id": "story-20261130-bdf35b3ccf",
       "data": "2026-11-30",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Babilonia Dinheiro Segredos 01 - A inflacao come a sua poupanca.mp4",
         "sha256": "bdf35b3ccfdb4fea066b33defa47b9d16eccee83c66cf1c790b2e0b827240425",
@@ -3164,7 +3164,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-bdf35b3ccf-Babilonia-Dinheiro-Segredos-01---A-inflacao-come-a-sua-poupa.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-bdf35b3ccf-Babilonia-Dinheiro-Segredos-01---A-inflacao-come-a-sua-poupa.mp4",
@@ -3173,13 +3173,30 @@
             "duracao_segundos": 30.75
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18132851518853423",
+            "publish_iniciado_em": "2026-11-30T09:33:36-03:00",
+            "id": "18120755765038351",
+            "publicado_em": "2026-11-30T09:33:43-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2555959441552109",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-11-30T09:33:49-03:00",
+            "post_id_candidato": "1184169747441900",
+            "finish_em": "2026-11-30T09:33:53-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjExODQxNjk3NTQxMDg1NjY=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1184169747441900",
+            "publicado_em": "2026-11-30T09:34:29-03:00"
+          },
+          "concluido_em": "2026-11-30T09:34:29-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-11-30T09:34:29-03:00"
     },
     {
       "id": "story-20261201-968f202bad",
