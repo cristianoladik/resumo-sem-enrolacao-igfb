@@ -9307,7 +9307,7 @@
       "id": "reel-20261201-0800-c8462a5ff5",
       "data": "2026-12-01",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 04 - Voce paga todo mundo.mp4",
         "sha256": "c8462a5ff55d2e4078ecfeaf951493e4d0e0b2af95bbf3cfa95913360a888743"
@@ -9320,12 +9320,17 @@
       },
       "instagram": {
         "legenda": "O homem mais rico da Babilônia começou sem nada.\n\nSem herança, sem dinheiro, sem nenhuma vantagem.\n\nÉ a mesma coisa com a sua bolsa.\n\nEntram dez, saem no máximo nove.\n\nParece simples demais?\n\nO livro diz: a verdade é sempre simples.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17906431275376542",
+        "publicado_em": "2026-12-01T08:28:34.069516-03:00"
       },
       "facebook": {
         "legenda": "O homem mais rico da Babilônia começou sem nada.\n\nSem herança, sem dinheiro, sem nenhuma vantagem.\n\nÉ a mesma coisa com a sua bolsa.\n\nEntram dez, saem no máximo nove.\n\nParece simples demais?\n\nO livro diz: a verdade é sempre simples.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "987796297366974",
+        "publicado_em": "2026-12-01T08:28:46.427362-03:00"
+      },
+      "concluido_em": "2026-12-01T08:28:46.437234-03:00"
     },
     {
       "id": "reel-20261201-1100-486729b6b6",
