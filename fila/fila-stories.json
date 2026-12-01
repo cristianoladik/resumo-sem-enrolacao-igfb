@@ -3203,7 +3203,7 @@
       "id": "story-20261201-968f202bad",
       "data": "2026-12-01",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Babilonia Do Mil ao Milhao 01 - Sem cortar o cafezinho.mp4",
         "sha256": "968f202badff26126d70e54fdeca70bf0f2d68216a4a978281fe91607d1adfcb",
@@ -3213,7 +3213,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-968f202bad-Babilonia-Do-Mil-ao-Milhao-01---Sem-cortar-o-cafezinho.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-968f202bad-Babilonia-Do-Mil-ao-Milhao-01---Sem-cortar-o-cafezinho.mp4",
@@ -3222,13 +3222,30 @@
             "duracao_segundos": 30.667
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18132957295853423",
+            "publish_iniciado_em": "2026-12-01T09:31:06-03:00",
+            "id": "18090552377708352",
+            "publicado_em": "2026-12-01T09:31:13-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1815373696252387",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-01T09:31:19-03:00",
+            "post_id_candidato": "1019949070512020",
+            "finish_em": "2026-12-01T09:31:23-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjEwMTk5NDkwNzM4NDUzNTM=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1019949070512020",
+            "publicado_em": "2026-12-01T09:31:59-03:00"
+          },
+          "concluido_em": "2026-12-01T09:31:59-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-01T09:31:59-03:00"
     },
     {
       "id": "story-20261202-76cde35d79",
