@@ -3219,7 +3219,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-968f202bad-Babilonia-Do-Mil-ao-Milhao-01---Sem-cortar-o-cafezinho.mp4",
             "sha256": "968f202badff26126d70e54fdeca70bf0f2d68216a4a978281fe91607d1adfcb",
             "tamanho_bytes": 7787129,
-            "duracao_segundos": 30.667
+            "duracao_segundos": 30.667,
+            "removido_da_release_em": "2026-12-01T09:32:03.332736-03:00"
           },
           "instagram": {
             "status": "publicado",
