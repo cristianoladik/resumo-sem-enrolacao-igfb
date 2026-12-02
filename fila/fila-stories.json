@@ -3268,7 +3268,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-76cde35d79-Credito-Vale-Mais-que-Dinheiro-01---Catorze-anos-pra-comprar.mp4",
             "sha256": "76cde35d7910f0ed695ae2709e4e3a4c1957169956615079269d9975030040c4",
             "tamanho_bytes": 7590709,
-            "duracao_segundos": 34.958
+            "duracao_segundos": 34.958,
+            "removido_da_release_em": "2026-12-02T09:32:52.284680-03:00"
           },
           "instagram": {
             "status": "publicado",
