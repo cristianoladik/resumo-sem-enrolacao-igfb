@@ -9337,7 +9337,7 @@
       "id": "reel-20261201-1100-486729b6b6",
       "data": "2026-12-01",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Mente Milionaria 04 - 7 dias sem reclamar.mp4",
         "sha256": "486729b6b69befe70ff0485d2dfcbe17cd9a18f0f7592c9a62d2e0ad94f85d80"
@@ -9350,18 +9350,23 @@
       },
       "instagram": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18148145107607712",
+        "publicado_em": "2026-12-01T22:57:32.168732-03:00"
       },
       "facebook": {
         "legenda": "Tenta ficar sete dias sem reclamar de nada.\n\nParece fácil, né?\n\nVocê vai se assustar com quantas vezes dá vontade.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nQuem culpa entrega o volante.\n\nQuem pergunta pega o volante de volta.\n\nSete dias.\n\nAceita o desafio?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "5074328756127582",
+        "publicado_em": "2026-12-01T22:57:42.521874-03:00"
+      },
+      "concluido_em": "2026-12-01T22:57:42.532326-03:00"
     },
     {
       "id": "reel-20261201-1400-d718de1923",
       "data": "2026-12-01",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 04 - Trabalhando de graca.mp4",
         "sha256": "d718de192376d35dd12bdd2717e3252799b91820ba722ec7bcd5e896bd5962c1"
@@ -9374,18 +9379,23 @@
       },
       "instagram": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nQuer dizer que o que você aprende vale mais que o salário.\n\nTem alguma coisa aqui que pode render mesmo sem mim?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17970144192210700",
+        "publicado_em": "2026-12-01T22:58:33.242858-03:00"
       },
       "facebook": {
         "legenda": "Um menino de nove anos foi trabalhar de graça.\n\nE aprendeu mais do que em qualquer escola.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nQuer dizer que o que você aprende vale mais que o salário.\n\nTem alguma coisa aqui que pode render mesmo sem mim?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "3062602550741755",
+        "publicado_em": "2026-12-01T22:58:51.087695-03:00"
+      },
+      "concluido_em": "2026-12-01T22:58:51.097991-03:00"
     },
     {
       "id": "reel-20261201-1700-a07008a32e",
       "data": "2026-12-01",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Trabalhe Quatro Horas 04 - Oitenta vinte e o cliente demitido.mp4",
         "sha256": "a07008a32eb67d5f301717230895da1b17cee3a3ddbac54bb4e6da91b87c21d9"
@@ -9398,18 +9408,23 @@
       },
       "instagram": {
         "legenda": "E se quase toda a sua dor de cabeça viesse de uns poucos clientes?\n\nO livro Trabalhe Quatro Horas por Semana manda fazer exatamente essa conta.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nFaz essa conta ainda essa semana.\n\nVocê vai se assustar com o tanto que dá pra cortar.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18100817066123499",
+        "publicado_em": "2026-12-01T22:59:51.522577-03:00"
       },
       "facebook": {
         "legenda": "E se quase toda a sua dor de cabeça viesse de uns poucos clientes?\n\nO livro Trabalhe Quatro Horas por Semana manda fazer exatamente essa conta.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nFaz essa conta ainda essa semana.\n\nVocê vai se assustar com o tanto que dá pra cortar.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2233319820612296",
+        "publicado_em": "2026-12-01T23:00:01.216255-03:00"
+      },
+      "concluido_em": "2026-12-01T23:00:01.226751-03:00"
     },
     {
       "id": "reel-20261201-2000-5cf7645367",
       "data": "2026-12-01",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 05 - As joias de vidro.mp4",
         "sha256": "5cf764536745f288ecde3c63c42c77e3e7264f0a29a81c79023746dac62187a2"
@@ -9422,12 +9437,17 @@
       },
       "instagram": {
         "legenda": "Ele guardou um ano inteiro.\n\nE entregou tudo pro homem errado.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o Arkad respondeu: sobre tijolo, eles dão ótimo conselho.\n\nCada um entende do que faz.\n\nPergunta pra quem faz aquilo todo dia.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18616852174066716",
+        "publicado_em": "2026-12-01T23:00:49.261194-03:00"
       },
       "facebook": {
         "legenda": "Ele guardou um ano inteiro.\n\nE entregou tudo pro homem errado.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o Arkad respondeu: sobre tijolo, eles dão ótimo conselho.\n\nCada um entende do que faz.\n\nPergunta pra quem faz aquilo todo dia.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "29972784982408879",
+        "publicado_em": "2026-12-01T23:01:00.790024-03:00"
+      },
+      "concluido_em": "2026-12-01T23:01:00.800534-03:00"
     },
     {
       "id": "reel-20261202-0800-6595a19329",
