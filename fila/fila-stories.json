@@ -3252,7 +3252,7 @@
       "id": "story-20261202-76cde35d79",
       "data": "2026-12-02",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Credito Vale Mais que Dinheiro 01 - Catorze anos pra comprar a vista.mp4",
         "sha256": "76cde35d7910f0ed695ae2709e4e3a4c1957169956615079269d9975030040c4",
@@ -3262,7 +3262,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-76cde35d79-Credito-Vale-Mais-que-Dinheiro-01---Catorze-anos-pra-comprar.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-76cde35d79-Credito-Vale-Mais-que-Dinheiro-01---Catorze-anos-pra-comprar.mp4",
@@ -3271,13 +3271,30 @@
             "duracao_segundos": 34.958
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18133044508853423",
+            "publish_iniciado_em": "2026-12-02T09:31:57-03:00",
+            "id": "18111872927205647",
+            "publicado_em": "2026-12-02T09:32:04-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1674754797447465",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-02T09:32:09-03:00",
+            "post_id_candidato": "1229147209679806",
+            "finish_em": "2026-12-02T09:32:13-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjEyMjkxNDcyMTMwMTMxMzk=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1229147209679806",
+            "publicado_em": "2026-12-02T09:32:49-03:00"
+          },
+          "concluido_em": "2026-12-02T09:32:49-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-02T09:32:49-03:00"
     },
     {
       "id": "story-20261203-637b4a53f7",
