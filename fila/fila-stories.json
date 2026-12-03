@@ -3301,7 +3301,7 @@
       "id": "story-20261203-637b4a53f7",
       "data": "2026-12-03",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Dinheiro os Segredos de Quem Tem 01 - Um milhao em bens.mp4",
         "sha256": "637b4a53f743f60c176e882685af92dbf84ca307a39090ee302fd671e678de7d",
@@ -3311,7 +3311,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-637b4a53f7-Dinheiro-os-Segredos-de-Quem-Tem-01---Um-milhao-em-bens.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-637b4a53f7-Dinheiro-os-Segredos-de-Quem-Tem-01---Um-milhao-em-bens.mp4",
@@ -3320,13 +3320,30 @@
             "duracao_segundos": 38.542
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18133143526853423",
+            "publish_iniciado_em": "2026-12-03T09:31:07-03:00",
+            "id": "18094627505307467",
+            "publicado_em": "2026-12-03T09:31:15-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "2218988895497219",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-03T09:31:24-03:00",
+            "post_id_candidato": "4685729725004051",
+            "finish_em": "2026-12-03T09:31:28-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjQ2ODU3Mjk3MjgzMzczODQ=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "4685729725004051",
+            "publicado_em": "2026-12-03T09:32:04-03:00"
+          },
+          "concluido_em": "2026-12-03T09:32:04-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-03T09:32:04-03:00"
     },
     {
       "id": "story-20261204-53de1e970a",
