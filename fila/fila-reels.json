@@ -9637,7 +9637,7 @@
       "id": "reel-20261203-1100-52514712ae",
       "data": "2026-12-03",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 06 - Emprestar pra parente.mp4",
         "sha256": "52514712ae2d328ee1071fa0adcf9b986f8c6425b1183fddc5a9a2fa04781d68"
@@ -9650,12 +9650,17 @@
       },
       "instagram": {
         "legenda": "Seu parente pediu dinheiro emprestado.\n\nE você não sabe como dizer não.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nGuarda o resto do ouro.\n\nE faz ele render com segurança.\n\nE na tampa da caixa: melhor um pouco de cuidado do que um grande arrependimento.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18123113566946861",
+        "publicado_em": "2026-12-03T11:24:56.970792-03:00"
       },
       "facebook": {
         "legenda": "Seu parente pediu dinheiro emprestado.\n\nE você não sabe como dizer não.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nGuarda o resto do ouro.\n\nE faz ele render com segurança.\n\nE na tampa da caixa: melhor um pouco de cuidado do que um grande arrependimento.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1872270460438472",
+        "publicado_em": "2026-12-03T11:25:09.652470-03:00"
+      },
+      "concluido_em": "2026-12-03T11:25:09.663565-03:00"
     },
     {
       "id": "reel-20261203-1400-4dfc15b650",
