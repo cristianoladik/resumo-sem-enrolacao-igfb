@@ -3317,7 +3317,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-637b4a53f7-Dinheiro-os-Segredos-de-Quem-Tem-01---Um-milhao-em-bens.mp4",
             "sha256": "637b4a53f743f60c176e882685af92dbf84ca307a39090ee302fd671e678de7d",
             "tamanho_bytes": 8649011,
-            "duracao_segundos": 38.542
+            "duracao_segundos": 38.542,
+            "removido_da_release_em": "2026-12-03T09:32:07.207412-03:00"
           },
           "instagram": {
             "status": "publicado",
