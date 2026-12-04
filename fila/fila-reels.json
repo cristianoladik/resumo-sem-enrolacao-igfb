@@ -9757,7 +9757,7 @@
       "id": "reel-20261204-0800-1fa06b890e",
       "data": "2026-12-04",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Trabalhe Quatro Horas 06 - Renda relativa.mp4",
         "sha256": "1fa06b890e54ed7b9dddf4c7786d2fa9688099f7c6c2c7fac462536eec154492"
@@ -9770,18 +9770,23 @@
       },
       "instagram": {
         "legenda": "Quem ganha mais: quem recebe dez mil por mês ou quem recebe cinco mil?\n\nParece óbvio, mas o livro Trabalhe Quatro Horas por Semana diz que depende.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nDa próxima vez que pensar em ganhar mais, faz também outra pergunta.\n\nQuantas horas da minha vida isso vai custar?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18006037542042516",
+        "publicado_em": "2026-12-04T12:26:14.532010-03:00"
       },
       "facebook": {
         "legenda": "Quem ganha mais: quem recebe dez mil por mês ou quem recebe cinco mil?\n\nParece óbvio, mas o livro Trabalhe Quatro Horas por Semana diz que depende.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nDa próxima vez que pensar em ganhar mais, faz também outra pergunta.\n\nQuantas horas da minha vida isso vai custar?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "3041139056264954",
+        "publicado_em": "2026-12-04T12:26:24.568885-03:00"
+      },
+      "concluido_em": "2026-12-04T12:26:24.581387-03:00"
     },
     {
       "id": "reel-20261204-1100-14d13952ff",
       "data": "2026-12-04",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Mente Milionaria 07 - Conta de padeiro.mp4",
         "sha256": "14d13952ff299b5f64264be83d24f26c6d61ee720a19c0c080ccba6e15da3df9"
@@ -9794,12 +9799,17 @@
       },
       "instagram": {
         "legenda": "A sua renda tem o tamanho de uma coisa.\n\nE não é o seu esforço.\n\nNo final eu te conto a pergunta que muda o tamanho da sua renda.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSó que jogando pequeno, o resultado também fica pequeno.\n\nResumindo: esforço é importante, mas quem manda na renda é o alcance.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18030710813870100",
+        "publicado_em": "2026-12-04T12:27:29.292093-03:00"
       },
       "facebook": {
         "legenda": "A sua renda tem o tamanho de uma coisa.\n\nE não é o seu esforço.\n\nNo final eu te conto a pergunta que muda o tamanho da sua renda.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSó que jogando pequeno, o resultado também fica pequeno.\n\nResumindo: esforço é importante, mas quem manda na renda é o alcance.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1675192224238228",
+        "publicado_em": "2026-12-04T12:27:41.242521-03:00"
+      },
+      "concluido_em": "2026-12-04T12:27:41.255517-03:00"
     },
     {
       "id": "reel-20261204-1400-b4089e9dee",
