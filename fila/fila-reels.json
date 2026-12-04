@@ -9667,7 +9667,7 @@
       "id": "reel-20261203-1400-4dfc15b650",
       "data": "2026-12-03",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 06 - Corrida dos ratos.mp4",
         "sha256": "4dfc15b650fa7561f519a0f48444101c048feb6f26cffacd6dbb5886740923f2"
@@ -9680,18 +9680,23 @@
       },
       "instagram": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17997915699112970",
+        "publicado_em": "2026-12-04T03:45:27.561029-03:00"
       },
       "facebook": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "30004158195855347",
+        "publicado_em": "2026-12-04T03:45:37.772034-03:00"
+      },
+      "concluido_em": "2026-12-04T03:45:37.784704-03:00"
     },
     {
       "id": "reel-20261203-1700-affe5cbdef",
       "data": "2026-12-03",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 06 - Emprestar pra parente.mp4",
         "sha256": "affe5cbdef7eeddb8f5969692f99c8643e97c0f7cf76c4ba94179e409cf59b75"
@@ -9704,18 +9709,23 @@
       },
       "instagram": {
         "legenda": "Ele ganhou cinquenta moedas de ouro do rei.\n\nE a primeira pessoa a pedir emprestado foi a irmã.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nGuarda o resto.\n\nE só empresta se tiver um jeito seguro de o dinheiro voltar.\n\nNa tampa da caixa tava gravado: melhor um pouco de cuidado do que um grande arrependimento.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18362940973218677",
+        "publicado_em": "2026-12-04T03:47:26.935011-03:00"
       },
       "facebook": {
         "legenda": "Ele ganhou cinquenta moedas de ouro do rei.\n\nE a primeira pessoa a pedir emprestado foi a irmã.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nGuarda o resto.\n\nE só empresta se tiver um jeito seguro de o dinheiro voltar.\n\nNa tampa da caixa tava gravado: melhor um pouco de cuidado do que um grande arrependimento.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2711741475951149",
+        "publicado_em": "2026-12-04T03:47:37.105381-03:00"
+      },
+      "concluido_em": "2026-12-04T03:47:37.118102-03:00"
     },
     {
       "id": "reel-20261203-2000-8a46fb5f39",
       "data": "2026-12-03",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 06 - Corrida dos ratos.mp4",
         "sha256": "8a46fb5f39c9852a2d8c032ff9a0affa0157f46a6d57f7c89fb15a3876ffb743"
@@ -9728,12 +9738,17 @@
       },
       "instagram": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18449323912131845",
+        "publicado_em": "2026-12-04T03:48:37.914729-03:00"
       },
       "facebook": {
         "legenda": "Você corre o mês inteiro e não sai do lugar.\n\nIsso tem nome.\n\nE tem saída.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nAté isso pagar as suas contas no lugar do salário.\n\nAí sim você sai da roda.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1457630879877906",
+        "publicado_em": "2026-12-04T03:48:45.424921-03:00"
+      },
+      "concluido_em": "2026-12-04T03:48:45.437108-03:00"
     },
     {
       "id": "reel-20261204-0800-1fa06b890e",
