@@ -9877,7 +9877,7 @@
       "id": "reel-20261204-2000-0e52d02ccb",
       "data": "2026-12-04",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Trabalhe Quatro Horas 07 - Teste antes de fabricar.mp4",
         "sha256": "0e52d02ccb63fa613f8492c621c1bfcc90955a9cf81f7daec837863648ce894d"
@@ -9890,12 +9890,17 @@
       },
       "instagram": {
         "legenda": "O maior erro de quem abre um negócio é fabricar primeiro e perguntar depois.\n\nO livro Trabalhe Quatro Horas por Semana ensina a inverter essa ordem.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nÉ um jeito de errar barato antes de apostar alto.\n\nIdeia boa não é a que você acha bonita.\n\nÉ a que alguém paga pra ter.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18148792471594279",
+        "publicado_em": "2026-12-04T20:18:38.688309-03:00"
       },
       "facebook": {
         "legenda": "O maior erro de quem abre um negócio é fabricar primeiro e perguntar depois.\n\nO livro Trabalhe Quatro Horas por Semana ensina a inverter essa ordem.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nÉ um jeito de errar barato antes de apostar alto.\n\nIdeia boa não é a que você acha bonita.\n\nÉ a que alguém paga pra ter.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1174332028506768",
+        "publicado_em": "2026-12-04T20:18:49.835106-03:00"
+      },
+      "concluido_em": "2026-12-04T20:18:49.845825-03:00"
     },
     {
       "id": "reel-20261205-0800-bed13723b9",
