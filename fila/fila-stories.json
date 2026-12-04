@@ -3366,7 +3366,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-53de1e970a-Em-Nome-do-Povo-01---Vinte-mil-que-viram-dez-mil.mp4",
             "sha256": "53de1e970a4a673a3119006cad2413fd6153f4270fe22332b9eb1c9724df8c9a",
             "tamanho_bytes": 7190181,
-            "duracao_segundos": 33.583
+            "duracao_segundos": 33.583,
+            "removido_da_release_em": "2026-12-04T13:57:22.252437-03:00"
           },
           "instagram": {
             "status": "publicado",
