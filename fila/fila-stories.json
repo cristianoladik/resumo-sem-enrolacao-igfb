@@ -3415,7 +3415,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-16bcdafb24-Me-Poupe-01---Dinheirofobia.mp4",
             "sha256": "16bcdafb2447b1365c1be32108eeec372e72bfafedccd2da1c7f03faebacdfb1",
             "tamanho_bytes": 12571942,
-            "duracao_segundos": 50.917
+            "duracao_segundos": 50.917,
+            "removido_da_release_em": "2026-12-05T09:34:33.656743-03:00"
           },
           "instagram": {
             "status": "publicado",
