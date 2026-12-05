@@ -9967,7 +9967,7 @@
       "id": "reel-20261205-1400-91d9fff066",
       "data": "2026-12-05",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Pai Rico 08 - Ativo x passivo.mp4",
         "sha256": "91d9fff06698d7bacc630fecff6b337adac0a648f585f5fa07e416896f3b3647"
@@ -9980,12 +9980,17 @@
       },
       "instagram": {
         "legenda": "A lição mais importante de finanças cabe em duas frases.\n\nE no final eu te mostro o passivo que quase todo mundo tem.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nÉ dinheiro saindo do bolso.\n\nPelo livro, isso é passivo.\n\nCompra primeiro o que coloca dinheiro no bolso.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18132062692850293",
+        "publicado_em": "2026-12-05T16:49:33.599288-03:00"
       },
       "facebook": {
         "legenda": "A lição mais importante de finanças cabe em duas frases.\n\nE no final eu te mostro o passivo que quase todo mundo tem.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nÉ dinheiro saindo do bolso.\n\nPelo livro, isso é passivo.\n\nCompra primeiro o que coloca dinheiro no bolso.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1111993958543715",
+        "publicado_em": "2026-12-05T16:49:43.784281-03:00"
+      },
+      "concluido_em": "2026-12-05T16:49:43.796262-03:00"
     },
     {
       "id": "reel-20261205-1700-7dfd479b77",
