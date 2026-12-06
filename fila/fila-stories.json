@@ -3464,7 +3464,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-409cc36aba-Os-Codigos-do-Milhao-01---O-salario-que-se-pagou-no-primeiro.mp4",
             "sha256": "409cc36aba00207d5e8b4887db1dfedf14449ee3c1dc0dcb2bb2b5f7101636ea",
             "tamanho_bytes": 7666732,
-            "duracao_segundos": 33.875
+            "duracao_segundos": 33.875,
+            "removido_da_release_em": "2026-12-06T09:33:18.486783-03:00"
           },
           "instagram": {
             "status": "publicado",
