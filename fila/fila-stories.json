@@ -3448,7 +3448,7 @@
       "id": "story-20261206-409cc36aba",
       "data": "2026-12-06",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Os Codigos do Milhao 01 - O salario que se pagou no primeiro mes.mp4",
         "sha256": "409cc36aba00207d5e8b4887db1dfedf14449ee3c1dc0dcb2bb2b5f7101636ea",
@@ -3458,7 +3458,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-409cc36aba-Os-Codigos-do-Milhao-01---O-salario-que-se-pagou-no-primeiro.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-409cc36aba-Os-Codigos-do-Milhao-01---O-salario-que-se-pagou-no-primeiro.mp4",
@@ -3467,13 +3467,30 @@
             "duracao_segundos": 33.875
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18133403737853423",
+            "publish_iniciado_em": "2026-12-06T09:32:15-03:00",
+            "id": "17929474536204910",
+            "publicado_em": "2026-12-06T09:32:23-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1179089121210208",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-06T09:32:35-03:00",
+            "post_id_candidato": "29550848861238766",
+            "finish_em": "2026-12-06T09:32:38-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjI5NTUwODQ4ODc3OTA1NDMx/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "29550848861238766",
+            "publicado_em": "2026-12-06T09:33:15-03:00"
+          },
+          "concluido_em": "2026-12-06T09:33:15-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-06T09:33:15-03:00"
     },
     {
       "id": "story-20261207-48256f151f",
