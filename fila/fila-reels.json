@@ -10027,7 +10027,7 @@
       "id": "reel-20261205-2000-d90099f19e",
       "data": "2026-12-05",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Trabalhe Quatro Horas 08 - Resolve sem me perguntar.mp4",
         "sha256": "d90099f19e9400bd4134bbad5141545949dc932c09c1ecaa7690bfeb481fe482"
@@ -10040,12 +10040,17 @@
       },
       "instagram": {
         "legenda": "Ele recebia tanta pergunta da equipe que não conseguia trabalhar.\n\nTodo probleminha virava uma mensagem esperando a resposta dele.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nSe tudo precisa passar por você, você vira o teto do seu negócio.\n\nPensa numa decisão pequena que alguém pode tomar no seu lugar a partir de hoje.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17983096598922810",
+        "publicado_em": "2026-12-05T23:41:36.696775-03:00"
       },
       "facebook": {
         "legenda": "Ele recebia tanta pergunta da equipe que não conseguia trabalhar.\n\nTodo probleminha virava uma mensagem esperando a resposta dele.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nSe tudo precisa passar por você, você vira o teto do seu negócio.\n\nPensa numa decisão pequena que alguém pode tomar no seu lugar a partir de hoje.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1706476084179855",
+        "publicado_em": "2026-12-05T23:41:47.212317-03:00"
+      },
+      "concluido_em": "2026-12-05T23:41:47.221371-03:00"
     },
     {
       "id": "reel-20261206-0800-b26ee6c387",
