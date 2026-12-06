@@ -10057,7 +10057,7 @@
       "id": "reel-20261206-0800-b26ee6c387",
       "data": "2026-12-06",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m30 - Pai Rico 09 - A casa onde voce mora.mp4",
         "sha256": "b26ee6c3873dfacc1f7a77ad60491ab7f7b85d41a36d4a68247152d63526e57e"
@@ -10070,12 +10070,17 @@
       },
       "instagram": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nDepois, o que os ativos rendem ajuda a pagar o luxo.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18122130448800055",
+        "publicado_em": "2026-12-06T09:31:20.553428-03:00"
       },
       "facebook": {
         "legenda": "A sua casa não é investimento.\n\nCalma, não sou eu que tô falando.\n\nÉ o livro Pai Rico, Pai Pobre.\n\nDepois, o que os ativos rendem ajuda a pagar o luxo.\n\nAtivo primeiro.\n\nCasa grande depois.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2225244531764126",
+        "publicado_em": "2026-12-06T09:31:30.880008-03:00"
+      },
+      "concluido_em": "2026-12-06T09:31:30.892934-03:00"
     },
     {
       "id": "reel-20261206-1100-9bd824db6d",
