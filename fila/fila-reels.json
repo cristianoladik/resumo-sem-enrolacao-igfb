@@ -10177,7 +10177,7 @@
       "id": "reel-20261206-2000-ef867b1ea4",
       "data": "2026-12-06",
       "horario": "20:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Trabalhe Quatro Horas 09 - O medo no papel.mp4",
         "sha256": "ef867b1ea4504fc79dd301fc9f14ac1ced80df265add5c1573827fb262136500"
@@ -10190,12 +10190,17 @@
       },
       "instagram": {
         "legenda": "Qual é a pior coisa que pode acontecer se você mudar de vida?\n\nPouca gente responde de verdade.\n\nA maioria só sente o medo e trava.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nAlgum dia é uma doença que leva os seus sonhos pro túmulo junto com você.\n\nSe tem algo que você vive empurrando pra algum dia, escreve esse medo hoje.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18019896227962693",
+        "publicado_em": "2026-12-06T22:08:40.401235-03:00"
       },
       "facebook": {
         "legenda": "Qual é a pior coisa que pode acontecer se você mudar de vida?\n\nPouca gente responde de verdade.\n\nA maioria só sente o medo e trava.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nAlgum dia é uma doença que leva os seus sonhos pro túmulo junto com você.\n\nSe tem algo que você vive empurrando pra algum dia, escreve esse medo hoje.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1064858299968942",
+        "publicado_em": "2026-12-06T22:08:50.538176-03:00"
+      },
+      "concluido_em": "2026-12-06T22:08:50.550361-03:00"
     },
     {
       "id": "reel-20261207-0800-81974b8adf",
