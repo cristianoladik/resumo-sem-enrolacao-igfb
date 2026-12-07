@@ -10207,7 +10207,7 @@
       "id": "reel-20261207-0800-81974b8adf",
       "data": "2026-12-07",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Trabalhe Quatro Horas 10 - Mini aposentadorias.mp4",
         "sha256": "81974b8adf833911e8c38e2a0992033f0c9ca53bffcfb712b91ebd2aa6922eee"
@@ -10220,12 +10220,17 @@
       },
       "instagram": {
         "legenda": "Por que esperar os sessenta e cinco anos pra finalmente descansar?\n\nO livro Trabalhe Quatro Horas por Semana questiona esse plano.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nA aposentadoria tradicional vira o plano de emergência, e não o único plano.\n\nQual seria a sua primeira mini-aposentadoria?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18103120364554534",
+        "publicado_em": "2026-12-07T09:33:18.460668-03:00"
       },
       "facebook": {
         "legenda": "Por que esperar os sessenta e cinco anos pra finalmente descansar?\n\nO livro Trabalhe Quatro Horas por Semana questiona esse plano.\n\nEssa lição está no livro Trabalhe 4 Horas por Semana.\n\nA aposentadoria tradicional vira o plano de emergência, e não o único plano.\n\nQual seria a sua primeira mini-aposentadoria?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1301002928889911",
+        "publicado_em": "2026-12-07T09:33:27.453111-03:00"
+      },
+      "concluido_em": "2026-12-07T09:33:27.467241-03:00"
     },
     {
       "id": "reel-20261207-1100-a113609810",
