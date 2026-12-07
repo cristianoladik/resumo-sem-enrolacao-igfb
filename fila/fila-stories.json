@@ -3513,7 +3513,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-48256f151f-Pense-como-um-Bilionario-01---Ficar-rico-e-facil-dificil-e-c.mp4",
             "sha256": "48256f151f38286a60b28cd323b7491deacf49fede731297b0fa081b4946a133",
             "tamanho_bytes": 10352817,
-            "duracao_segundos": 49.375
+            "duracao_segundos": 49.375,
+            "removido_da_release_em": "2026-12-07T09:32:24.241707-03:00"
           },
           "instagram": {
             "status": "publicado",
