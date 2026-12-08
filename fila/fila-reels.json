@@ -10357,7 +10357,7 @@
       "id": "reel-20261208-0800-680a80753a",
       "data": "2026-12-08",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m30 - Pai Rico 13 - O negocio de quem.mp4",
         "sha256": "680a80753a7d338ced60f572455975e9b44f3406a40d8cfd10e11bba1d3f1a86"
@@ -10370,12 +10370,17 @@
       },
       "instagram": {
         "legenda": "O seu emprego não é o seu negócio.\n\nÉ o negócio do seu patrão.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nO emprego paga as contas de hoje.\n\nOs ativos pagam as de amanhã.\n\nEntão me responde: quantos itens tem a sua lista hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18143466487536506",
+        "publicado_em": "2026-12-08T09:34:13.981471-03:00"
       },
       "facebook": {
         "legenda": "O seu emprego não é o seu negócio.\n\nÉ o negócio do seu patrão.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nO emprego paga as contas de hoje.\n\nOs ativos pagam as de amanhã.\n\nEntão me responde: quantos itens tem a sua lista hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1557660619576143",
+        "publicado_em": "2026-12-08T09:34:24.918730-03:00"
+      },
+      "concluido_em": "2026-12-08T09:34:24.931625-03:00"
     },
     {
       "id": "reel-20261208-1100-54de7d0c37",
