@@ -10447,7 +10447,7 @@
       "id": "reel-20261208-1700-41ca0a760c",
       "data": "2026-12-08",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 13 - O plano do Dabasir.mp4",
         "sha256": "41ca0a760c2b16bc821063263be129fd91f0aae4e1d2ba3f2f5caf55601322dd"
@@ -10460,12 +10460,17 @@
       },
       "instagram": {
         "legenda": "Um homem afundado em dívida escreveu o plano dele em placas de barro.\n\nMilhares de anos depois, um professor traduziu as placas e testou o plano na própria vida.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nMostraram a lista pros credores, pagaram vinte por cento por mês, e viveram com setenta.\n\nOs credores toparam.\n\nE os dez por cento viraram um investimento pra aposentadoria.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18109460858339846",
+        "publicado_em": "2026-12-08T17:42:35.709438-03:00"
       },
       "facebook": {
         "legenda": "Um homem afundado em dívida escreveu o plano dele em placas de barro.\n\nMilhares de anos depois, um professor traduziu as placas e testou o plano na própria vida.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nMostraram a lista pros credores, pagaram vinte por cento por mês, e viveram com setenta.\n\nOs credores toparam.\n\nE os dez por cento viraram um investimento pra aposentadoria.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1146500794753513",
+        "publicado_em": "2026-12-08T17:42:47.684318-03:00"
+      },
+      "concluido_em": "2026-12-08T17:42:47.694911-03:00"
     },
     {
       "id": "reel-20261208-2000-63e18a6e59",
