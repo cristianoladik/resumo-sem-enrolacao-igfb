@@ -10387,7 +10387,7 @@
       "id": "reel-20261208-1100-54de7d0c37",
       "data": "2026-12-08",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Babilonia 13 - O plano do Dabasir.mp4",
         "sha256": "54de7d0c37d52272379ac9ef9ffd5ee1c45478804cd5968c776a554d3527b9f6"
@@ -10400,18 +10400,23 @@
       },
       "instagram": {
         "legenda": "Ele devia pra tanta gente que fugiu da própria cidade.\n\nVirou escravo.\n\nQuase morreu no deserto.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE tinha dinheiro guardado que ninguém podia cobrar.\n\nEm mais ou menos um ano e meio, pagou o último credor.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18583773838072746",
+        "publicado_em": "2026-12-08T15:01:21.216552-03:00"
       },
       "facebook": {
         "legenda": "Ele devia pra tanta gente que fugiu da própria cidade.\n\nVirou escravo.\n\nQuase morreu no deserto.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE tinha dinheiro guardado que ninguém podia cobrar.\n\nEm mais ou menos um ano e meio, pagou o último credor.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1164722489616236",
+        "publicado_em": "2026-12-08T15:01:33.459878-03:00"
+      },
+      "concluido_em": "2026-12-08T15:01:33.471905-03:00"
     },
     {
       "id": "reel-20261208-1400-687803383d",
       "data": "2026-12-08",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m00 - Pai Rico 13 - O negocio de quem.mp4",
         "sha256": "687803383d4886fce44678a8f3f32750c36a743d167195a3bed82a0710a593e8"
@@ -10424,12 +10429,17 @@
       },
       "instagram": {
         "legenda": "O seu emprego não é o seu negócio.\n\nÉ o negócio do seu patrão.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nO emprego paga as contas de hoje.\n\nOs ativos pagam as de amanhã.\n\nEntão me responde: quantos itens tem a sua lista hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18390838255232078",
+        "publicado_em": "2026-12-08T15:02:27.777376-03:00"
       },
       "facebook": {
         "legenda": "O seu emprego não é o seu negócio.\n\nÉ o negócio do seu patrão.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nO emprego paga as contas de hoje.\n\nOs ativos pagam as de amanhã.\n\nEntão me responde: quantos itens tem a sua lista hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "3322579304601350",
+        "publicado_em": "2026-12-08T15:02:39.645744-03:00"
+      },
+      "concluido_em": "2026-12-08T15:02:39.657732-03:00"
     },
     {
       "id": "reel-20261208-1700-41ca0a760c",
