@@ -3562,7 +3562,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-d283d6f39a-Tamanho-1m00---Babilonia-01---As-muralhas-da-Babilonia.mp4",
             "sha256": "d283d6f39a82815491df42a47e22594504ea3420372d4248b0d1f635b7de2ac2",
             "tamanho_bytes": 14494897,
-            "duracao_segundos": 51.667
+            "duracao_segundos": 51.667,
+            "removido_da_release_em": "2026-12-08T09:32:49.503014-03:00"
           },
           "instagram": {
             "status": "publicado",
