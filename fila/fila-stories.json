@@ -3611,7 +3611,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-e6ffa459d1-Tamanho-1m00---Mente-Milionaria-01---Termostato-do-dinheiro.mp4",
             "sha256": "e6ffa459d1aef1eabaa20d650e76e9f92b379c7a226a9e522f1299ef02d18c6d",
             "tamanho_bytes": 12047604,
-            "duracao_segundos": 51.542
+            "duracao_segundos": 51.542,
+            "removido_da_release_em": "2026-12-09T09:35:00.553719-03:00"
           },
           "instagram": {
             "status": "publicado",
