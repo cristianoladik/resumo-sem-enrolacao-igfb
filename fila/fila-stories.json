@@ -3595,7 +3595,7 @@
       "id": "story-20261209-e6ffa459d1",
       "data": "2026-12-09",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m00 - Mente Milionaria 01 - Termostato do dinheiro.mp4",
         "sha256": "e6ffa459d1aef1eabaa20d650e76e9f92b379c7a226a9e522f1299ef02d18c6d",
@@ -3605,7 +3605,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-e6ffa459d1-Tamanho-1m00---Mente-Milionaria-01---Termostato-do-dinheiro.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-e6ffa459d1-Tamanho-1m00---Mente-Milionaria-01---Termostato-do-dinheiro.mp4",
@@ -3614,13 +3614,30 @@
             "duracao_segundos": 51.542
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18133672897853423",
+            "publish_iniciado_em": "2026-12-09T09:34:02-03:00",
+            "id": "18188073697439077",
+            "publicado_em": "2026-12-09T09:34:09-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "29925044627099931",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-09T09:34:16-03:00",
+            "post_id_candidato": "1175073708331585",
+            "finish_em": "2026-12-09T09:34:20-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjExNzUwNzM3MTE2NjQ5MTg=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "1175073708331585",
+            "publicado_em": "2026-12-09T09:34:57-03:00"
+          },
+          "concluido_em": "2026-12-09T09:34:57-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-09T09:34:57-03:00"
     },
     {
       "id": "story-20261210-6c93c01c3a",
