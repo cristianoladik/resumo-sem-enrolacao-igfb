@@ -10537,7 +10537,7 @@
       "id": "reel-20261209-1100-fcfc54e795",
       "data": "2026-12-09",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Pai Rico 13 - O negocio de quem.mp4",
         "sha256": "fcfc54e795b84b13dd06de6772db8df423147380bbc2953b8aba96d9641073eb"
@@ -10550,18 +10550,23 @@
       },
       "instagram": {
         "legenda": "O seu emprego não é o seu negócio.\n\nÉ o negócio do seu patrão.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nO emprego paga as contas de hoje.\n\nOs ativos pagam as de amanhã.\n\nEntão me responde: quantos itens tem a sua lista hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18172710154468221",
+        "publicado_em": "2026-12-09T15:53:06.495856-03:00"
       },
       "facebook": {
         "legenda": "O seu emprego não é o seu negócio.\n\nÉ o negócio do seu patrão.\n\nEssa lição está no livro Pai Rico, Pai Pobre.\n\nO emprego paga as contas de hoje.\n\nOs ativos pagam as de amanhã.\n\nEntão me responde: quantos itens tem a sua lista hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "2784874885243587",
+        "publicado_em": "2026-12-09T15:53:23.524581-03:00"
+      },
+      "concluido_em": "2026-12-09T15:53:23.537187-03:00"
     },
     {
       "id": "reel-20261209-1400-07987581f2",
       "data": "2026-12-09",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 1m30 - Mente Milionaria 14 - Agir com medo.mp4",
         "sha256": "07987581f2620d75a04175c92e11a5ede8a43a095864277faee19918f0f5809f"
@@ -10574,12 +10579,17 @@
       },
       "instagram": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17930223399204033",
+        "publicado_em": "2026-12-09T15:54:42.616606-03:00"
       },
       "facebook": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1499059158844499",
+        "publicado_em": "2026-12-09T15:54:57.760685-03:00"
+      },
+      "concluido_em": "2026-12-09T15:54:57.773558-03:00"
     },
     {
       "id": "reel-20261209-1700-19e7b5adc1",
