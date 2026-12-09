@@ -10507,7 +10507,7 @@
       "id": "reel-20261209-0800-f2cb06c39d",
       "data": "2026-12-09",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 13 - O plano do Dabasir.mp4",
         "sha256": "f2cb06c39d9e1a4884a36a47c7874ba000c9c28ee19c6dd31690381bbcf49113"
@@ -10520,12 +10520,17 @@
       },
       "instagram": {
         "legenda": "Ele devia pra meia cidade.\n\nVirou escravo, fugiu pelo deserto e quase morreu.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNo fim da história, o Dabasir mandou trazer comida pro Tarkad.\n\nOnde tem determinação, o caminho aparece.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18112489904263755",
+        "publicado_em": "2026-12-09T09:32:12.354777-03:00"
       },
       "facebook": {
         "legenda": "Ele devia pra meia cidade.\n\nVirou escravo, fugiu pelo deserto e quase morreu.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nNo fim da história, o Dabasir mandou trazer comida pro Tarkad.\n\nOnde tem determinação, o caminho aparece.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "29481227514903232",
+        "publicado_em": "2026-12-09T09:32:21.973547-03:00"
+      },
+      "concluido_em": "2026-12-09T09:32:21.986566-03:00"
     },
     {
       "id": "reel-20261209-1100-fcfc54e795",
