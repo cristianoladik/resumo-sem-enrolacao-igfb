@@ -10687,7 +10687,7 @@
       "id": "reel-20261210-1100-8e5964e1c1",
       "data": "2026-12-10",
       "horario": "11:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Mente Milionaria 14 - Agir com medo.mp4",
         "sha256": "8e5964e1c1c06a8b2da977aa81981e56f9e493eaf9959fba1935ce374041265e"
@@ -10700,18 +10700,23 @@
       },
       "instagram": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17968278642217759",
+        "publicado_em": "2026-12-10T19:20:35.435908-03:00"
       },
       "facebook": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1681589756705300",
+        "publicado_em": "2026-12-10T19:20:43.822205-03:00"
+      },
+      "concluido_em": "2026-12-10T19:20:43.835005-03:00"
     },
     {
       "id": "reel-20261210-1400-35ce9d3da1",
       "data": "2026-12-10",
       "horario": "14:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Babilonia 14 - A sorte.mp4",
         "sha256": "35ce9d3da19834b2839bb0152b52da77f7a0b3b7f77c77668e156bb03ed5a469"
@@ -10724,18 +10729,23 @@
       },
       "instagram": {
         "legenda": "A sorte não é o que você pensa.\n\nUm livro de cem anos diz que ela foge de um tipo de pessoa.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18154072303539854",
+        "publicado_em": "2026-12-10T19:21:55.398236-03:00"
       },
       "facebook": {
         "legenda": "A sorte não é o que você pensa.\n\nUm livro de cem anos diz que ela foge de um tipo de pessoa.\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1719446016472030",
+        "publicado_em": "2026-12-10T19:22:05.667631-03:00"
+      },
+      "concluido_em": "2026-12-10T19:22:05.680343-03:00"
     },
     {
       "id": "reel-20261210-1700-8753886778",
       "data": "2026-12-10",
       "horario": "17:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 3m00 - Mente Milionaria 14 - Agir com medo.mp4",
         "sha256": "8753886778df39624a73fa50cbd1bbb22dd76a8599c8196f5f3cb7351f3ea64f"
@@ -10748,12 +10758,17 @@
       },
       "instagram": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "17909951811349347",
+        "publicado_em": "2026-12-10T19:23:07.061186-03:00"
       },
       "facebook": {
         "legenda": "Esperar o medo passar é a maior armadilha que existe.\n\nPorque ele nunca passa.\n\nEssa lição está no livro Os Segredos da Mente Milionária.\n\nSe você faz o que é difícil, a vida fica fácil.\n\nQual medo tá te segurando hoje?\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1958658061992570",
+        "publicado_em": "2026-12-10T19:23:18.292488-03:00"
+      },
+      "concluido_em": "2026-12-10T19:23:18.304492-03:00"
     },
     {
       "id": "reel-20261210-2000-f38c95668b",
