@@ -10657,7 +10657,7 @@
       "id": "reel-20261210-0800-4668dfcbd5",
       "data": "2026-12-10",
       "horario": "08:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "Tamanho 2m30 - Babilonia 14 - A sorte.mp4",
         "sha256": "4668dfcbd5acbb6ac1972fd7e8bed6c17d137235f7643a69bdd90fb3f3b0c63b"
@@ -10670,12 +10670,17 @@
       },
       "instagram": {
         "legenda": "Você já viu uma chance boa e falou: depois eu vejo?\n\nE quando voltou, ela tinha sumido?\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
+        "status": "publicado",
+        "id": "18103720364667479",
+        "publicado_em": "2026-12-10T09:32:21.435231-03:00"
       },
       "facebook": {
         "legenda": "Você já viu uma chance boa e falou: depois eu vejo?\n\nE quando voltou, ela tinha sumido?\n\nEssa lição está no livro O Homem Mais Rico da Babilônia.\n\nE o tecelão entendeu: sorte não é achar bolsa na rua.\n\nÉ agarrar a oportunidade.\n\nA sorte segue a oportunidade.\n\nE gosta de quem age.\n\nSegue a página pra ver mais livros assim: @resumosemenrolacao",
-        "status": "pendente"
-      }
+        "status": "publicado",
+        "id": "1199671495977273",
+        "publicado_em": "2026-12-10T09:32:34.368115-03:00"
+      },
+      "concluido_em": "2026-12-10T09:32:34.380790-03:00"
     },
     {
       "id": "reel-20261210-1100-8e5964e1c1",
