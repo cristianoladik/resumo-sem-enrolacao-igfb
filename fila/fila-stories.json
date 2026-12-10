@@ -3644,7 +3644,7 @@
       "id": "story-20261210-6c93c01c3a",
       "data": "2026-12-10",
       "horario": "09:00",
-      "status": "pendente",
+      "status": "concluido",
       "origem": {
         "arquivo": "A Sutil Arte 02 - O baterista que saiu dos Beatles.mp4",
         "sha256": "6c93c01c3a3f9c389ffa1ff9e236c072731f8bb44f28efc892171079606cbc7f",
@@ -3654,7 +3654,7 @@
       "partes": [
         {
           "ordem": 1,
-          "status": "pendente",
+          "status": "concluido",
           "midia": {
             "asset": "story-6c93c01c3a-A-Sutil-Arte-02---O-baterista-que-saiu-dos-Beatles.mp4",
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-6c93c01c3a-A-Sutil-Arte-02---O-baterista-que-saiu-dos-Beatles.mp4",
@@ -3663,13 +3663,30 @@
             "duracao_segundos": 35.917
           },
           "instagram": {
-            "status": "pendente"
+            "status": "publicado",
+            "tentativas": 1,
+            "container_id": "18133775356853423",
+            "publish_iniciado_em": "2026-12-10T09:33:29-03:00",
+            "id": "17994389427083846",
+            "publicado_em": "2026-12-10T09:33:36-03:00"
           },
           "facebook": {
-            "status": "pendente"
-          }
+            "status": "publicado",
+            "tentativas": 1,
+            "video_id": "1673133240866038",
+            "finish_tentativas": 1,
+            "finish_iniciado_em": "2026-12-10T09:33:43-03:00",
+            "post_id_candidato": "3015521295459185",
+            "finish_em": "2026-12-10T09:33:46-03:00",
+            "url": "https://facebook.com/stories/122094839025498721/UzpfSVNDOjMwMTU1MjEyOTg3OTI1MTg=/?view_single=1",
+            "id_tipo": "post_id",
+            "id": "3015521295459185",
+            "publicado_em": "2026-12-10T09:34:23-03:00"
+          },
+          "concluido_em": "2026-12-10T09:34:23-03:00"
         }
-      ]
+      ],
+      "concluido_em": "2026-12-10T09:34:23-03:00"
     },
     {
       "id": "story-20261211-3383b643cc",
