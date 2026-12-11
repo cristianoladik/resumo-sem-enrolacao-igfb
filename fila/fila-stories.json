@@ -3709,7 +3709,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-3383b643cc-Babilonia-Casais-Inteligentes-02---O-poupador.mp4",
             "sha256": "3383b643cc747e025dff2d728f1e3e573eef7772845eb32a20d1810e6ff71de0",
             "tamanho_bytes": 9454811,
-            "duracao_segundos": 36.5
+            "duracao_segundos": 36.5,
+            "removido_da_release_em": "2026-12-11T09:33:44.266833-03:00"
           },
           "instagram": {
             "status": "publicado",
