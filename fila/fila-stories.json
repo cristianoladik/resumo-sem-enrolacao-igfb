@@ -3758,7 +3758,8 @@
             "url_publica": "https://github.com/cristianoladik/resumo-sem-enrolacao-igfb/releases/download/fila-instagram-facebook/story-fe8ffa8a5f-Babilonia-Como-Fazer-Amigos-02---O-mecanico-e-o-combustivel-.mp4",
             "sha256": "fe8ffa8a5f22a6ffa223542ecd385e7613f1ffb30525eb91c629172a9c5e5f66",
             "tamanho_bytes": 7788698,
-            "duracao_segundos": 30.625
+            "duracao_segundos": 30.625,
+            "removido_da_release_em": "2026-12-12T09:33:56.092644-03:00"
           },
           "instagram": {
             "status": "publicado",
